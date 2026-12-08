@@ -1,6 +1,6 @@
 <h1 align="center">🏹 ARTEMIS</h1>
 <p align="center"><strong>A</strong>utomated <strong>R</strong>ed <strong>T</strong>eaming <strong>E</strong>ngine with <strong>M</strong>ulti-agent <strong>I</strong>ntelligent <strong>S</strong>upervision</p>
-<p align="center">ARTEMIS is an autonomous agent created by the <a href=stanford.edu/>Stanford Trinity project</a> to automate vulnerability discovery.</p>
+<p align="center">ARTEMIS is an autonomous agent created by the Stanford Trinity project to automate vulnerability discovery.</p>
 
 #### Quickstart
 
